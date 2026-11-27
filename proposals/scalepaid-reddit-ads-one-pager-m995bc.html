@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reddit Ads Specialists | ScalePaid</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sp-orange-red:#FF4500;
+  --sp-black:#0E0F11;
+  --sp-charcoal:#18191D;
+  --sp-off-white:#F5F5F0;
+  --sp-gold:#FDC171;
+  --sp-green:#26D100;
+  --sp-gradient:linear-gradient(90deg,#FF4500,#FDC171);
+  --sp-muted-on-dark:rgba(245,245,240,.66);
+  --sp-muted-on-light:rgba(14,15,17,.62);
+  --sp-rule-on-dark:rgba(245,245,240,.14);
+  --sp-rule-on-light:rgba(14,15,17,.12);
+  --font-serif:'Instrument Serif',Georgia,serif;
+  --font-sans:'Instrument Sans',Arial,system-ui,sans-serif;
+  --page-w:8.5in;
+  --page-h:11in;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#3a3b3f;font-family:var(--font-sans);color:var(--sp-black)}
+a{color:inherit;text-decoration:none}
+
+.page{
+  --u:calc(var(--page-w) / 100);
+  position:relative;width:var(--page-w);height:var(--page-h);
+  margin:calc(var(--u) * 4) auto;overflow:hidden;
+  background:var(--sp-off-white);
+  padding:calc(var(--u) * 4.2) calc(var(--u) * 6) 0;
+  box-shadow:0 calc(var(--u) * 1) calc(var(--u) * 4) rgba(0,0,0,.45);
+  display:flex;flex-direction:column;
+}
+.page > *{flex-shrink:0}
+
+/* Top bar */
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:calc(var(--u) * 1.8)}
+.top img{height:calc(var(--u) * 3.6);width:auto;display:block}
+.ref{display:flex;align-items:flex-end;gap:calc(var(--u) * 1);font-size:calc(var(--u) * 1.25);letter-spacing:.1em;text-transform:uppercase;color:var(--sp-muted-on-light);font-weight:600}
+.ref .line{width:calc(var(--u) * 22);border-bottom:1px solid var(--sp-rule-on-light);height:calc(var(--u) * 2)}
+
+/* Hero */
+.hero{background:var(--sp-black);color:var(--sp-off-white);border-radius:calc(var(--u) * 2.2);padding:calc(var(--u) * 3.2) calc(var(--u) * 4) calc(var(--u) * 3.2);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:calc(var(--u) * -14);top:calc(var(--u) * -18);width:calc(var(--u) * 44);height:calc(var(--u) * 44);border-radius:50%;background:radial-gradient(circle,rgba(255,69,0,.32) 0%,rgba(255,69,0,0) 68%)}
+.hero > *{position:relative;z-index:1}
+.hero{display:grid;grid-template-columns:1.7fr 1fr;column-gap:calc(var(--u) * 4);align-items:center}
+.eyebrow{font-size:calc(var(--u) * 1.3);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sp-orange-red);display:flex;align-items:center;gap:calc(var(--u) * 1)}
+.eyebrow::before{content:"";width:calc(var(--u) * 2.6);height:1.5px;background:currentColor}
+.hero .eyebrow{color:var(--sp-gold);margin-bottom:calc(var(--u) * 1.6)}
+h1{font-family:var(--font-serif);font-weight:400;font-size:calc(var(--u) * 4.4);line-height:1.04;letter-spacing:-.015em}
+h1 em{font-style:italic;color:var(--sp-orange-red)}
+.lede{font-size:calc(var(--u) * 1.75);line-height:1.45;color:var(--sp-muted-on-dark);margin-top:calc(var(--u) * 1.4);max-width:40ch}
+.stats{border-left:1px solid var(--sp-rule-on-dark);padding-left:calc(var(--u) * 3)}
+.stat + .stat{border-top:1px solid var(--sp-rule-on-dark);margin-top:calc(var(--u) * 1.1);padding-top:calc(var(--u) * 1.1)}
+.stat .num{font-family:var(--font-serif);font-size:calc(var(--u) * 3.2);line-height:1;color:var(--sp-green)}
+.stat .label{font-size:calc(var(--u) * 1.3);line-height:1.35;color:var(--sp-muted-on-dark);margin-top:calc(var(--u) * .3)}
+.stat .tag{font-size:calc(var(--u) * 1.05);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sp-orange-red);margin-top:calc(var(--u) * .3)}
+
+/* Section heads */
+.sec{margin-top:calc(var(--u) * 2.1)}
+.compare-wrap{margin-top:calc(var(--u) * 1.8)}
+h2{font-family:var(--font-serif);font-weight:400;font-size:calc(var(--u) * 3.2);line-height:1.08;letter-spacing:-.01em;margin-top:calc(var(--u) * .9)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:calc(var(--u) * 4)}
+.sec-head p{font-size:calc(var(--u) * 1.5);line-height:1.45;color:var(--sp-muted-on-light);max-width:38ch;text-align:right}
+
+/* Compare */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u) * 2);margin-top:calc(var(--u) * 1.4)}
+.col{border-radius:calc(var(--u) * 1.6);padding:calc(var(--u) * 1.7) calc(var(--u) * 2.2)}
+.col--them{background:#fff;border:1px solid var(--sp-rule-on-light)}
+.col--us{background:#fff;border:1.5px solid var(--sp-orange-red);box-shadow:0 calc(var(--u) * 1) calc(var(--u) * 3) rgba(255,69,0,.12)}
+.col h3{font-size:calc(var(--u) * 1.25);font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:calc(var(--u) * .6);color:var(--sp-muted-on-light)}
+.col--us h3{color:var(--sp-orange-red)}
+.col ul{list-style:none}
+.col li{display:flex;gap:calc(var(--u) * 1.2);align-items:flex-start;font-size:calc(var(--u) * 1.5);line-height:1.35;padding:calc(var(--u) * .4) 0}
+.col--them li{color:var(--sp-muted-on-light)}
+.mk{flex-shrink:0;width:calc(var(--u) * 2.1);height:calc(var(--u) * 2.1);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:calc(var(--u) * 1.2);font-weight:700;margin-top:calc(var(--u) * .1)}
+.mk.ok{color:var(--sp-green);background:rgba(38,209,0,.12)}
+.mk.no{color:var(--sp-muted-on-light);background:rgba(14,15,17,.06)}
+
+/* Hub diagram */
+.hub{display:grid;grid-template-columns:1fr calc(var(--u) * 15) 1fr;grid-template-rows:repeat(3,auto);column-gap:calc(var(--u) * 4.2);row-gap:calc(var(--u) * 1);margin-top:calc(var(--u) * 1.4);position:relative}
+.core{grid-column:2;grid-row:1 / 4;align-self:center;aspect-ratio:1;border-radius:50%;background:var(--sp-black);color:var(--sp-off-white);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;z-index:2;box-shadow:0 0 0 calc(var(--u) * .7) var(--sp-off-white),0 0 0 calc(var(--u) * .95) var(--sp-orange-red)}
+.core b{font-family:var(--font-serif);font-weight:400;font-size:calc(var(--u) * 2.6);line-height:1.02}
+.core span{font-size:calc(var(--u) * 1.05);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sp-gold);margin-top:calc(var(--u) * .7)}
+.node{background:#fff;border:1px solid var(--sp-rule-on-light);border-radius:calc(var(--u) * 1.4);padding:calc(var(--u) * 1) calc(var(--u) * 1.5);position:relative;display:flex;gap:calc(var(--u) * 1.4);align-items:flex-start}
+.node::after{content:"";position:absolute;top:50%;width:calc(var(--u) * 4.2);border-top:1.5px dashed var(--sp-orange-red);opacity:.55}
+.node.l::after{right:calc(var(--u) * -4.3)}
+.node.r::after{left:calc(var(--u) * -4.3)}
+.node.l{grid-column:1}
+.node.edge.l::after{right:calc(var(--u) * -11.7);width:calc(var(--u) * 11.7)}
+.node.edge.r::after{left:calc(var(--u) * -11.7);width:calc(var(--u) * 11.7)}
+.node.r{grid-column:3}
+.ico{flex-shrink:0;width:calc(var(--u) * 3.6);height:calc(var(--u) * 3.6);border-radius:calc(var(--u) * .9);background:rgba(255,69,0,.08);display:flex;align-items:center;justify-content:center}
+.ico svg{width:calc(var(--u) * 2.1);height:calc(var(--u) * 2.1);stroke:var(--sp-orange-red);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.node h4{font-family:var(--font-sans);font-weight:700;font-size:calc(var(--u) * 1.64);line-height:1.25}
+.node p{font-size:calc(var(--u) * 1.35);line-height:1.4;color:var(--sp-muted-on-light);margin-top:calc(var(--u) * .3)}
+
+/* Pricing */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u) * 2);margin-top:calc(var(--u) * 1.6)}
+.plan{background:#fff;border:1px solid var(--sp-rule-on-light);border-radius:calc(var(--u) * 1.6);padding:calc(var(--u) * 1.7) calc(var(--u) * 2.4) calc(var(--u) * 1.5);position:relative}
+.plan.feat{border:1.5px solid var(--sp-orange-red)}
+.flag{position:absolute;top:calc(var(--u) * -1.2);right:calc(var(--u) * 2.4);background:var(--sp-gradient);color:#fff;font-size:calc(var(--u) * 1);font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:calc(var(--u) * .5) calc(var(--u) * 1.4);border-radius:999px}
+.plan-top{display:flex;justify-content:space-between;align-items:baseline;gap:calc(var(--u) * 1)}
+.plan-name{font-weight:700;font-size:calc(var(--u) * 1.8)}
+.price{font-family:var(--font-serif);font-size:calc(var(--u) * 3.6);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.price small{font-family:var(--font-sans);font-size:calc(var(--u) * 1.3);color:var(--sp-muted-on-light);letter-spacing:0;margin-left:2px}
+.plan-for{font-size:calc(var(--u) * 1.4);color:var(--sp-muted-on-light);margin-top:calc(var(--u) * .2)}
+.plan ul{list-style:none;margin-top:calc(var(--u) * 1.2);border-top:1px solid var(--sp-rule-on-light);padding-top:calc(var(--u) * 1)}
+.plan li{display:flex;gap:calc(var(--u) * 1);font-size:calc(var(--u) * 1.5);line-height:1.35;padding:calc(var(--u) * .35) 0}
+.plan li .mk{width:calc(var(--u) * 1.8);height:calc(var(--u) * 1.8);font-size:calc(var(--u) * 1)}
+.extras{display:flex;justify-content:center;gap:calc(var(--u) * 3);margin-top:calc(var(--u) * 1.4);font-size:calc(var(--u) * 1.4);color:var(--sp-muted-on-light)}
+.extras span{display:flex;align-items:center;gap:calc(var(--u) * .8)}
+.extras span::before{content:"";width:calc(var(--u) * .7);height:calc(var(--u) * .7);border-radius:50%;background:var(--sp-orange-red)}
+.extra{border-top:2px solid var(--sp-orange-red);padding-top:calc(var(--u) * 1)}
+.extra b{display:block;font-size:calc(var(--u) * 1.5);font-weight:700}
+.extra span{display:block;font-size:calc(var(--u) * 1.35);line-height:1.4;color:var(--sp-muted-on-light);margin-top:calc(var(--u) * .3)}
+
+/* Close band */
+.close{margin:auto calc(var(--u) * -6) 0;background:var(--sp-black);color:var(--sp-off-white);padding:calc(var(--u) * 2.4) calc(var(--u) * 6);display:flex;justify-content:space-between;align-items:center;gap:calc(var(--u) * 3)}
+.close h2{margin:0;font-size:calc(var(--u) * 2.8)}
+.close p{font-size:calc(var(--u) * 1.4);color:var(--sp-muted-on-dark);margin-top:calc(var(--u) * .6)}
+.close p a{color:var(--sp-orange-red);font-weight:600}
+.cta{display:inline-block;flex-shrink:0;font-size:calc(var(--u) * 1.6);font-weight:700;padding:calc(var(--u) * 1.5) calc(var(--u) * 3.4);border-radius:999px;background:var(--sp-gradient);color:#fff;white-space:nowrap}
+
+@page{size:8.5in 11in;margin:0}
+@media print{
+  body{background:#fff}
+  .page{margin:0;box-shadow:none}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<section class="page">
+
+  <div class="top">
+    <img src="data:image/png;base64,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" alt="ScalePaid">
+  </div>
+
+  <div class="hero">
+    <div>
+    <h1>Reddit Ads, run by a team <em>specialized</em> in the Reddit Ads platform.</h1>
+    <p class="lede">Save yourself the time, the effort and the unknown by working with an experienced team that knows the platform and how these audiences work. ScalePaid runs Reddit as a dedicated practice, from subreddit research to revenue reporting.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="num">15:1</div><div class="label">ROAS</div><div class="tag">Jewellery &middot; Reddit Ads</div></div>
+      <div class="stat"><div class="num">300%</div><div class="label">increase in leads</div><div class="tag">B2B SaaS</div></div>
+      <div class="stat"><div class="num">$127</div><div class="label">per qualified lead</div><div class="tag">Financial services</div></div>
+    </div>
+  </div>
+
+  <div class="compare-wrap">
+    <div class="compare">
+      <div class="col col--them">
+        <h3>A generalist or junior hire</h3>
+        <ul>
+          <li><span class="mk no">&times;</span>Copies Meta ads onto Reddit and gets downvoted</li>
+          <li><span class="mk no">&times;</span>Targets whole subreddits, pays for the wrong clicks</li>
+          <li><span class="mk no">&times;</span>Reddit is one channel of ten on their list</li>
+        </ul>
+      </div>
+      <div class="col col--us">
+        <h3>The ScalePaid team</h3>
+        <ul>
+          <li><span class="mk ok">&check;</span>Reddit-native creative written from real threads</li>
+          <li><span class="mk ok">&check;</span>Targeting built on community research</li>
+          <li><span class="mk ok">&check;</span>A strategist, media buyer and CRO designer</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head">
+      <div>
+        <h2>One team owns the whole program.</h2>
+      </div>
+    </div>
+    <div class="hub">
+      <div class="node l edge" style="grid-row:1">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></div>
+        <div><h4>Market Research</h4><p>Subreddit mapping, competitors</p></div>
+      </div>
+      <div class="node l" style="grid-row:2">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M7.5 9.5h9M7.5 13h6"/></svg></div>
+        <div><h4>Ad Design &amp; Copy</h4><p>Reddit-native copy, custom imagery</p></div>
+      </div>
+      <div class="node l edge" style="grid-row:3">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 7h7M4 12h11M4 17h7"/><circle cx="17" cy="7" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+        <div><h4>Lead Automation &amp; CRM</h4><p>CRM integration, lead nurturing</p></div>
+      </div>
+
+      <div class="core"><b>Your Reddit<br>program</b></div>
+
+      <div class="node r edge" style="grid-row:1">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9.5" r="2.3"/><path d="M15.5 14.4c2.6-.4 4.6 1.2 5 4.1"/></svg></div>
+        <div><h4>Audience Creation</h4><p>Ideal customer profiles, retargeting</p></div>
+      </div>
+      <div class="node r" style="grid-row:2">
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2"/><path d="M3.5 8.5h17M8 12.5h8M8 16h5"/></svg></div>
+        <div><h4>Landing Pages</h4><p>CRO best practice, conversion funnels</p></div>
+      </div>
+      <div class="node r edge" style="grid-row:3">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V5M16 20v-7M21 20H3"/></svg></div>
+        <div><h4>Reporting &amp; Analysis</h4><p>Custom reports, data integration</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head">
+      <div>
+        <h2>Published up front. Grows with you.</h2>
+      </div>
+      <p>Flat monthly fee. Love us or leave us in the first 90 days.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <div class="plan-top"><div class="plan-name">Reddit Ads Pilot</div><div class="price">$2,500<small>/mo</small></div></div>
+        <div class="plan-for">We run your ad platform. Tiered by ad budget.</div>
+        <ul><li><span class="mk ok">&check;</span>Research, creative, tracking, weekly tests</li></ul>
+      </div>
+      <div class="plan feat">
+        <span class="flag">Full funnel</span>
+        <div class="plan-top"><div class="plan-name">End-to-End Growth</div><div class="price">$4,000<small>/mo</small></div></div>
+        <div class="plan-for">We run your ads and your funnel.</div>
+        <ul><li><span class="mk ok">&check;</span>Plus monthly landing pages, revenue tracking</li></ul>
+      </div>
+    </div>
+    <div class="extras"><span>Performance incentives once the pilot proves the channel</span><span>Ad spend paid direct to Reddit</span><span>You own every account</span></div>
+  </div>
+
+  <div class="close">
+    <div>
+      <h2>See where your buyers are on Reddit.</h2>
+      <p>Free 30-minute strategy call &middot; Full pricing at <a href="https://scalepaid.digital/pricing">scalepaid.digital/pricing</a></p>
+    </div>
+    <a class="cta" href="https://form.typeform.com/to/lf3pnicO">Book a strategy call</a>
+  </div>
+
+</section>
+</body>
+</html>
